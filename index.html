@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Prashant R Waghmare – Resume</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Calibri', 'Segoe UI', Arial, sans-serif;
+    font-size: 10.5pt;
+    color: #1a1a1a;
+    background: #fff;
+    line-height: 1.55;
+  }
+
+  .page {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 36px 44px 44px;
+  }
+
+  /* ── HEADER ── */
+  .header {
+    text-align: center;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #1a3560;
+    margin-bottom: 16px;
+  }
+  .header h1 {
+    font-size: 22pt;
+    font-weight: 800;
+    color: #1a3560;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .header .role {
+    font-size: 10pt;
+    color: #444;
+    margin-top: 4px;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+  }
+  .contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2px 16px;
+    font-size: 9.2pt;
+    color: #444;
+    margin-top: 7px;
+  }
+  .contact-row a { color: #1a3560; text-decoration: none; }
+  .contact-row span { display: inline-flex; align-items: center; gap: 4px; }
+
+  /* ── SECTION ── */
+  .section { margin-bottom: 18px; }
+  .section-title {
+    font-size: 9pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.6px;
+    color: #1a3560;
+    border-bottom: 1.5px solid #1a3560;
+    padding-bottom: 2px;
+    margin-bottom: 9px;
+  }
+
+  /* ── SUMMARY ── */
+  .summary ul { padding-left: 16px; }
+  .summary ul li { font-size: 9.8pt; color: #2d2d2d; margin-bottom: 3px; }
+
+  /* ── SKILLS ── */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: 145px 1fr;
+    row-gap: 4px;
+    font-size: 9.5pt;
+  }
+  .skill-label { font-weight: 700; color: #1a3560; padding-right: 6px; }
+  .skill-value { color: #2d2d2d; }
+
+  /* ── EXPERIENCE ── */
+  .job { margin-bottom: 18px; }
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 1px;
+  }
+  .job-company { font-size: 11pt; font-weight: 700; color: #1a3560; }
+  .job-period { font-size: 9pt; color: #555; }
+  .job-role { font-size: 9.8pt; font-style: italic; color: #555; margin-bottom: 5px; }
+
+  /* ── PROJECT ── */
+  .project { margin-top: 9px; padding-left: 14px; border-left: 2px solid #c0cfe8; }
+  .project-title { font-weight: 700; font-size: 9.8pt; color: #1a1a1a; margin-bottom: 1px; }
+  .project-client { font-size: 9pt; color: #666; font-style: italic; margin-bottom: 3px; }
+  .project-desc { font-size: 9.3pt; color: #444; margin-bottom: 5px; }
+
+  ul { padding-left: 16px; }
+  ul li { margin-bottom: 3px; font-size: 9.5pt; color: #2d2d2d; }
+
+  /* ── TECH LINE ── */
+  .tech-line { margin-top: 6px; font-size: 9pt; color: #444; }
+  .tech-line strong { color: #1a3560; }
+
+  /* ── EDUCATION ── */
+  .edu-row { display: flex; justify-content: space-between; align-items: baseline; }
+  .edu-degree { font-weight: 700; font-size: 10.5pt; color: #1a1a1a; }
+  .edu-year { font-size: 9pt; color: #555; }
+  .edu-note { font-size: 9.3pt; color: #555; margin-top: 2px; }
+
+  /* ── HIGHLIGHTS ── */
+  .highlights ul li { margin-bottom: 4px; }
+
+  @media print {
+    body { font-size: 10pt; }
+    .page { padding: 22px 32px 28px; }
+    a { color: #1a3560 !important; text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ═══════════ HEADER ═══════════ -->
+  <div class="header">
+    <h1>PRASHANT R WAGHMARE</h1>
+    <div class="role">Software Engineer – AI/ML &nbsp;|&nbsp; LLM Platform Engineering &nbsp;|&nbsp; Computer Vision &amp; NLP</div>
+    <div class="contact-row">
+      <span>&#9993; prashant100994@gmail.com</span>
+      <span>&#9990; +91 8788755516</span>
+      <span>&#128205; Pune, India</span>
+      <span>&#128279; <a href="https://www.linkedin.com/in/prashant-waghmare-30b451252/">linkedin.com/in/prashant-waghmare-30b451252</a></span>
+      <span>&#128218; ~8 Years Experience</span>
+    </div>
+  </div>
+
+  <!-- ═══════════ PROFILE SUMMARY ═══════════ -->
+  <div class="section summary">
+    <div class="section-title">Profile Summary</div>
+    <ul style="margin-top:2px;">
+      <li>Software Engineer and AI/ML specialist with 8 years of experience in designing and deploying
+          end-to-end intelligent systems spanning LLM platform engineering, deep learning,
+          computer vision, and NLP.</li>
+      <li>Strong expertise in building personalised recommendation engines using transformer-based
+          architectures (RoBERTa, ALBERT, GPT-2) with custom user-embedding fusion techniques, and
+          in developing vector-search-based memory and context retrieval systems using RAG.</li>
+      <li>Hands-on experience architecting enterprise-grade AI agent platforms on Kubernetes,
+          integrating LLM routing, observability, and secure API access at scale.</li>
+      <li>Proven track record of delivering production Computer Vision systems on edge devices
+          (Jetson Nano/Xavier) and scalable ML pipelines on cloud infrastructure (AWS EC2, S3, Glue).</li>
+      <li>Proficient across the full AI/ML lifecycle — data engineering, model development,
+          multi-GPU training, MLOps (MLflow), and cloud deployment.</li>
+      <li>An enterprising team player with strong analytical and problem-solving skills, with a
+          consistent ability to translate complex research into impactful, production-ready solutions.</li>
+    </ul>
+  </div>
+
+  <!-- ═══════════ SKILLS ═══════════ -->
+  <div class="section">
+    <div class="section-title">Technical Skills</div>
+    <div class="skills-grid">
+      <span class="skill-label">Languages</span>
+      <span class="skill-value">Python, SQL</span>
+
+      <span class="skill-label">LLM / GenAI</span>
+      <span class="skill-value">LiteLLM, OpenAI SDK, Langfuse, ChromaDB, Milvus, Vector Stores, RAG, LLM Tool-Calling, Embeddings</span>
+
+      <span class="skill-label">Deep Learning</span>
+      <span class="skill-value">PyTorch, TensorFlow, Keras, HuggingFace Transformers, RoBERTa, ALBERT, GPT-2, T5x, BiGRU, K-Sparse Encoding, Focal Loss, FP16 Mixed Precision, Multi-GPU Training</span>
+
+      <span class="skill-label">ML / CV / NLP</span>
+      <span class="skill-value">YOLO, OpenCV, Scikit-learn, Random Forest, XGBoost, DBScan, SVM, KNN, K-Means, RASA, SpaCy, NLTK, Author2Vec, Seaborn</span>
+
+      <span class="skill-label">Frameworks</span>
+      <span class="skill-value">FastAPI, Flask, PySpark, SQLAlchemy, Alembic</span>
+
+      <span class="skill-label">Data &amp; Viz</span>
+      <span class="skill-value">Pandas, NumPy, Matplotlib, Plotly, Altair, Bokeh, Databricks</span>
+
+      <span class="skill-label">Infrastructure</span>
+      <span class="skill-value">Kubernetes, Istio (mTLS / AuthorizationPolicy), Pulumi (IaC), Docker, AWS (EC2, S3, ECR, SageMaker)</span>
+
+      <span class="skill-label">Databases</span>
+      <span class="skill-value">PostgreSQL, MySQL, Oracle DB, SQLite, MS SQL Server</span>
+
+      <span class="skill-label">MLOps</span>
+      <span class="skill-value">MLflow, AWS S3 (model storage), AWS Glue (ETL), EC2 (GPU)</span>
+
+      <span class="skill-label">DevOps / CI-CD</span>
+      <span class="skill-value">Zuul CI, GitHub Actions, Renovate, UV (Python packaging), Git</span>
+
+      <span class="skill-label">Edge AI</span>
+      <span class="skill-value">Jetson Nano, Jetson Xavier</span>
+
+    </div>
+  </div>
+
+  <!-- ═══════════ WORK EXPERIENCE ═══════════ -->
+  <div class="section">
+    <div class="section-title">Work Experience</div>
+
+    <!-- ── BMW Techworks ── -->
+    <div class="job">
+      <div class="job-header">
+        <span class="job-company">BMW Techworks India</span>
+        <span class="job-period">Nov 2024 – Present</span>
+      </div>
+      <div class="job-role">Software Engineer – AI/ML</div>
+
+      <!-- Project: HIVE -->
+      <div class="project">
+        <div class="project-title">Project 1: HIVE – Enterprise LLM Agent Platform</div>
+        <div class="project-desc">
+          BMW's internal platform that allows engineering teams to build, deploy, and manage AI agents
+          at scale — abstracting away Kubernetes infrastructure complexity and providing managed LLM
+          routing, agent lifecycle management, and end-to-end observability.
+        </div>
+        <ul>
+          <li>Designed and built REST APIs (FastAPI) covering the full AI agent lifecycle — create,
+              configure, update, and delete agents — with PostgreSQL-backed persistence and
+              version-controlled database schema migrations.</li>
+          <li>Integrated a centralised LLM proxy (LiteLLM) to manage per-user and per-team access keys
+              and route requests to BMW's internal LLM APIs; identified a security vulnerability where
+              users could call the LLM gateway directly, bypassing platform controls, and resolved it
+              by implementing a network-level access restriction in the Kubernetes service mesh (Istio).</li>
+          <li>Built a dynamic Kubernetes-based agent deployment system using Infrastructure-as-Code
+              (Pulumi), supporting on-demand agent pod provisioning, always-on agents, deployment
+              teardown, and real-time status monitoring.</li>
+          <li>Developed example agents to help new teams onboard to the platform — including a
+              JIRA ticket summariser that uses LLM tool-calling — with integrated tracing
+              (Langfuse) for observability and BMW's secure machine-to-machine authentication for
+              LLM API access.</li>
+          <li>Delivered multi-environment deployment support (test / integration / production) with
+              automated CI/CD pipelines and dependency management.</li>
+        </ul>
+        <div class="tech-line"><strong>Tech:</strong> Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, LiteLLM, OpenAI SDK, Langfuse, Kubernetes, Istio, Pulumi (IaC), Docker, AWS ECR, JWT Auth</div>
+      </div>
+
+      <!-- Project: Smart Shortcuts CARLA -->
+      <div class="project">
+        <div class="project-title">Project 2: Smart Shortcuts – Personalised In-Car Feature Recommendation Engine</div>
+        <div class="project-desc">
+          End-to-end deep learning system that predicts which BMW car features (Navigation, Climate,
+          Radio, Spotify, Recharge, etc.) a driver is most likely to use next, based on their
+          personal usage history. Built iteratively across multiple model generations with
+          progressively deeper personalisation.
+        </div>
+        <ul>
+          <li>Built a complete data pipeline using PySpark and AWS Glue to extract and transform
+              driver interaction data from BMW's internal data platform; segmented users by engagement
+              level (Inactive, Casual, Power Users); trained a custom RoBERTa text classifier to predict
+              one of 20 car feature categories, using focal loss and class balancing to handle skewed
+              data distributions.</li>
+          <li>Trained a compact GPT-2 language model (39M parameters) to predict the next likely
+              in-car command from a sequence of driver events; also built a more efficient ALBERT
+              classifier (877K parameters) with a domain-specific 4,000-token vocabulary, trained
+              on 8 GPUs in parallel on AWS EC2.</li>
+          <li>Implemented a two-stage personalisation pipeline: a separate model first learns a
+              compact representation of each driver's behaviour history, then that profile is combined
+              with the live text input via multi-head attention — so the same command from two
+              different drivers produces different, personalised predictions (Late Fusion).</li>
+          <li>Advanced the personalisation further by injecting each driver's profile directly into
+              the transformer model's input stage, so user context influences every layer of the
+              model's reasoning rather than only the final output; used learnable weights to
+              automatically calibrate the fusion strength; trained with half-precision (FP16) on
+              multi-GPU setups (Early Fusion).</li>
+          <li>Applied strict data quality filters to ensure only drivers with sufficient and consistent
+              interaction history (across 3 months of data) were used for training, improving
+              model reliability.</li>
+          <li>Tracked all experiments with MLflow and stored trained models on AWS S3; also evaluated
+              Google's T5 architecture as an alternative sequence modelling approach.</li>
+        </ul>
+        <div class="tech-line"><strong>Tech:</strong> Python, PyTorch, RoBERTa, ALBERT, GPT-2, T5x, BiGRU, K-Sparse Encoding, HuggingFace Transformers, PySpark, AWS Glue, S3, EC2 (multi-GPU), MLflow, Focal Loss, FP16 Mixed Precision</div>
+      </div>
+
+      <!-- Project: Context Core Platform -->
+      <div class="project">
+        <div class="project-title">Project 3: Context Core Platform – Vehicle Memory &amp; Context Retrieval System</div>
+        <div class="project-desc">
+          A Python-based system that stores a vehicle's driving history as searchable memories and
+          allows users or applications to query them in natural language — enabling personalised,
+          context-aware in-vehicle intelligence.
+        </div>
+        <ul>
+          <li>Built a memory ingestion pipeline that reads raw driving session data, uses an LLM to
+              extract and structure key information (events, driver preferences, mood, session metadata)
+              into a compact summary, and stores it alongside a vector embedding for fast similarity search.</li>
+          <li>Designed the system with two swappable storage backends — ChromaDB and Milvus —
+              sharing all business logic, so the underlying database can be changed without modifying
+              any application code.</li>
+          <li>Developed a query expansion technique that automatically broadens a user's natural language
+              question before searching, improving recall accuracy when the phrasing doesn't closely
+              match what's stored in memory.</li>
+          <li>Built a question-answering module that retrieves the most relevant past episodes and
+              generates a context-aware, cited response — allowing queries like "When did I last drive
+              in heavy rain?" or "What music do I usually play during long trips?"</li>
+          <li>Maintained a clean two-phase architecture (memory formation → memory retrieval) with
+              each stage independently testable, making the system easy to extend or replace components.</li>
+        </ul>
+        <div class="tech-line"><strong>Tech:</strong> Python, ChromaDB, Milvus, LLM (structured extraction &amp; embeddings), Vector Search, RAG (Retrieval-Augmented Generation)</div>
+      </div>
+    </div>
+
+    <!-- ── Tata Technologies ── -->
+    <div class="job">
+      <div class="job-header">
+        <span class="job-company">Tata Technologies Ltd</span>
+        <span class="job-period">Jul 2022 – Nov 2024</span>
+      </div>
+      <div class="job-role">Software Developer (Data Scientist)</div>
+
+      <!-- TATA Tinplate -->
+      <div class="project">
+        <div class="project-title">Project 1: Defect Detection on Metal Sheets</div>
+        <div class="project-client">Client: TATA Tinplate</div>
+        <div class="project-desc">
+          Computer Vision system to detect and classify defects — dent, crack, and corrosion — on
+          running metal sheets in real-time for enhanced quality control in manufacturing.
+        </div>
+        <ul>
+          <li>Developed and deployed a YOLO-based object detection model on edge device (Jetson Nano)
+              for real-time, on-premise defect classification.</li>
+          <li>Optimised and preprocessed diverse defect datasets to improve model accuracy and reduce
+              false positives in the deep learning pipeline.</li>
+          <li>Built a Flask + Plotly dashboard for real-time defect monitoring and reporting.</li>
+          <li>Managed incident response and ensured 100% data processing accuracy.</li>
+        </ul>
+        <div class="tech-line"><strong>Tech:</strong> Python, Flask, YOLO, S3, PostgreSQL, Plotly, Jetson Nano</div>
+      </div>
+
+      <!-- Cummins -->
+      <div class="project">
+        <div class="project-title">Project 2: Gasket Detection System</div>
+        <div class="project-client">Client: Cummins</div>
+        <div class="project-desc">
+          Computer Vision system focused on precise gasket detection and orientation identification
+          across diverse manufacturing contexts.
+        </div>
+        <ul>
+          <li>Developed and deployed end-to-end YOLO-based gasket detection pipeline on Jetson Xavier.</li>
+          <li>Applied advanced data preprocessing to improve model precision across diverse assembly contexts.</li>
+          <li>Implemented Oracle DB integration for structured storage and retrieval of detection insights.</li>
+          <li>Monitored real-time system performance and addressed anomalies proactively.</li>
+        </ul>
+        <div class="tech-line"><strong>Tech:</strong> Python, YOLO, Oracle DB, Plotly, Jetson Xavier</div>
+      </div>
+
+      <!-- TATA Motors -->
+      <div class="project">
+        <div class="project-title">Project 3: Sensor Fault Detection System</div>
+        <div class="project-client">Client: TATA Motors</div>
+        <div class="project-desc">
+          ML system for accurate identification and timely reporting of anomalies in sensor data
+          streams for enhanced operational reliability.
+        </div>
+        <ul>
+          <li>Developed and deployed ML ensemble models (Random Forest, XGBoost, DBScan) on AWS EC2.</li>
+          <li>Built data processing pipelines to clean and prepare sensor time-series data for modelling.</li>
+          <li>Created dashboards and ad-hoc reports for real-time anomaly monitoring and stakeholder review.</li>
+          <li>Maintained 100% daily data processing accuracy rate through proactive incident management.</li>
+        </ul>
+        <div class="tech-line"><strong>Tech:</strong> Python, Flask, PostgreSQL, Random Forest, XGBoost, DBScan, Plotly, AWS EC2</div>
+      </div>
+    </div>
+
+    <!-- ── Pythonnut Technologies ── -->
+    <div class="job">
+      <div class="job-header">
+        <span class="job-company">Pythonnut Technologies, Pune</span>
+        <span class="job-period">Jan 2019 – Jul 2022</span>
+      </div>
+      <div class="job-role">Data Scientist &nbsp;<span style="font-weight:400; color:#666;">(Client: Red Hat)</span></div>
+
+      <!-- Project 1: Health Records NLP -->
+      <div class="project">
+        <div class="project-title">Project 1: Electronic Health Records Stratification (ML + NLP)</div>
+        <div class="project-desc">
+          ML-based NLP pipeline to classify and stratify electronic health records (EHR) into
+          medical subdomains for clinical decision support.
+        </div>
+        <ul>
+          <li>Built a multi-class text classification pipeline using NLP (NLTK) to accurately categorise
+              medical notes into subdomains, enabling faster clinical triage.</li>
+          <li>Applied data preprocessing, tokenisation, and feature engineering on EHR text corpora.</li>
+          <li>Developed and compared ML classifiers (Logistic Regression, KNN, Decision Tree, Random Forest)
+              to select the highest-accuracy model for production deployment.</li>
+        </ul>
+        <div class="tech-line"><strong>Tech:</strong> Python, NLTK, Scikit-learn, Logistic Regression, KNN, Decision Tree, Random Forest, Pandas</div>
+      </div>
+
+      <!-- Project 2: Banking Interest Rate Prediction -->
+      <div class="project">
+        <div class="project-title">Project 2: Interest Rate Prediction for Banking Collateral</div>
+        <div class="project-desc">
+          Automated banking process to determine appropriate interest rates for client collateral
+          using regression and ensemble learning, deployed as a Flask API.
+        </div>
+        <ul>
+          <li>Designed a regression pipeline using Linear Regression, tree-based models, and ensemble
+              techniques to predict interest rates from collateral features.</li>
+          <li>Deployed the model as a Flask microservice to automate banking decisioning workflows.</li>
+          <li>Performed end-to-end data preparation, model evaluation, and production handoff.</li>
+        </ul>
+        <div class="tech-line"><strong>Tech:</strong> Python, Flask, Linear Regression, Random Forest, XGBoost, Scikit-learn, SQL, AWS</div>
+      </div>
+
+      <!-- Project 3: Drug Immunity Analysis -->
+      <div class="project">
+        <div class="project-title">Project 3: Drug Effects on Immunity Analysis</div>
+        <div class="project-desc">
+          Analytical ML model to study the impact of pharmaceutical drugs on multiple immunity types
+          using mathematical modelling and classification techniques.
+        </div>
+        <ul>
+          <li>Applied Logistic Regression, KNN, Decision Tree, and Random Forest on drug-immunity
+              datasets to classify immune response patterns.</li>
+          <li>Conducted exploratory data analysis and statistical modelling to surface actionable insights.</li>
+          <li>Maintained complete ML lifecycle: data preparation, model training, evaluation, and reporting.</li>
+        </ul>
+        <div class="tech-line"><strong>Tech:</strong> Python, Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn</div>
+      </div>
+
+      <div style="margin-top:7px; font-size:9.5pt; color:#444;">
+        <strong>Additional contributions:</strong> Built NLP pipelines for auto-document recommendation
+        (RASA, SpaCy, NLTK), speech-to-text, sentiment analysis, and text classification; developed
+        Computer Vision POCs for object detection and face mask detection (TensorFlow, OpenCV);
+        created Plotly/Matplotlib dashboards; executed on-premise RDBMS data migration projects.
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ═══════════ KEY HIGHLIGHTS ═══════════ -->
+  <div class="section highlights">
+    <div class="section-title">Key Highlights</div>
+    <ul>
+      <li>Built a personalised in-car recommendation engine across multiple model generations — from a basic text classifier to a deep-personalisation transformer model where each driver's behaviour profile directly influences the prediction at every layer of the network.</li>
+      <li>Contributed to BMW's enterprise LLM infrastructure (HIVE platform) powering multiple internal product teams across BMW Group.</li>
+      <li>Built a vehicle episodic memory system with dual ChromaDB / Milvus backends, enabling natural language recall over driving sessions.</li>
+      <li>Identified and documented a security gap in LiteLLM deployment; proposed and implemented Istio network-layer remediation.</li>
+      <li>Deployed production edge AI systems on Jetson Nano and Jetson Xavier for real-time CV in manufacturing environments.</li>
+      <li>8 years spanning full AI/ML project lifecycle: data engineering, model development, multi-GPU training, MLOps, edge/cloud deployment, and continuous improvement.</li>
+    </ul>
+  </div>
+
+  <!-- ═══════════ EDUCATION ═══════════ -->
+  <div class="section">
+    <div class="section-title">Education</div>
+    <div class="edu-row">
+      <span class="edu-degree">Bachelor of Engineering (BE)</span>
+      <span class="edu-year">2012 – 2016</span>
+    </div>
+    <div class="edu-note">Shivaji University &nbsp;|&nbsp; 67.67%</div>
+  </div>
+
+</div><!-- end page -->
+</body>
+</html>
