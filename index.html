@@ -4,6 +4,11 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Prashant R Waghmare – Resume</title>
+<meta name="description" content="Resume of Prashant R Waghmare — Software Engineer (AI/ML) with 8 years of experience in LLM platforms, deep learning, computer vision and NLP." />
+<meta property="og:title" content="Prashant R Waghmare – Resume" />
+<meta property="og:description" content="Software Engineer (AI/ML) — LLM platforms, deep learning, computer vision, NLP. 8 years experience." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='12' fill='%231a3560'/><text y='68' x='50' text-anchor='middle' font-size='52' font-family='Arial' font-weight='bold' fill='white'>P</text></svg>" />
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -115,14 +120,89 @@
   /* ── HIGHLIGHTS ── */
   .highlights ul li { margin-bottom: 4px; }
 
+  /* ── ACTION BAR (screen only) ── */
+  .action-bar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #1a3560;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 24px;
+    font-family: 'Calibri', 'Segoe UI', Arial, sans-serif;
+    font-size: 10pt;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+  }
+  .action-bar .bar-name {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+  .action-bar .bar-role {
+    font-size: 8.5pt;
+    color: #93c5fd;
+    margin-top: 1px;
+  }
+  .action-bar button {
+    background: #fff;
+    color: #1a3560;
+    border: none;
+    border-radius: 4px;
+    padding: 7px 16px;
+    font-size: 9.5pt;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: background 0.15s;
+  }
+  .action-bar button:hover { background: #e0eaff; }
+
+  /* ── PAGE BACKGROUND (screen only) ── */
+  body {
+    background: #dde3ea;
+  }
+  .page {
+    box-shadow: 0 2px 16px rgba(0,0,0,0.13);
+    background: #fff;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 640px) {
+    .page { padding: 20px 18px 28px; }
+    .header h1 { font-size: 16pt; letter-spacing: 1px; }
+    .header .role { font-size: 9pt; }
+    .contact-row { font-size: 8.5pt; gap: 2px 10px; }
+    .skills-grid { grid-template-columns: 1fr; }
+    .skill-label { margin-bottom: 0; }
+    .job-header { flex-direction: column; gap: 2px; }
+    .action-bar { padding: 8px 14px; }
+    .action-bar .bar-role { display: none; }
+  }
+
   @media print {
-    body { font-size: 10pt; }
-    .page { padding: 22px 32px 28px; }
+    body { font-size: 10pt; background: #fff !important; }
+    .action-bar { display: none !important; }
+    .page { padding: 22px 32px 28px; box-shadow: none !important; }
     a { color: #1a3560 !important; text-decoration: none; }
   }
 </style>
 </head>
 <body>
+
+<!-- Action Bar (hidden on print) -->
+<div class="action-bar">
+  <div>
+    <div class="bar-name">Prashant R Waghmare</div>
+    <div class="bar-role">Software Engineer – AI/ML</div>
+  </div>
+  <button onclick="window.print()">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+    Download / Print PDF
+  </button>
+</div>
 <div class="page">
 
   <!-- ═══════════ HEADER ═══════════ -->
