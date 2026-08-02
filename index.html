@@ -187,6 +187,86 @@
     .action-bar { display: none !important; }
     .page { padding: 22px 32px 28px; box-shadow: none !important; }
     a { color: #1a3560 !important; text-decoration: none; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .header h1 { color: #1a3560 !important; -webkit-text-fill-color: #1a3560 !important;
+                 background: none !important; }
+    .reveal { opacity: 1 !important; transform: none !important; }
+    .project { transform: none !important; }
+  }
+
+  /* ── KEYFRAMES ── */
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(22px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes slideDown {
+    from { opacity: 0; transform: translateY(-100%); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes nameShimmer {
+    0%   { background-position: -300% center; }
+    100% { background-position: 300% center; }
+  }
+  @keyframes barPulse {
+    0%, 100% { box-shadow: 0 2px 8px rgba(0,0,0,0.18); }
+    50%       { box-shadow: 0 2px 18px rgba(26,53,96,0.35); }
+  }
+
+  /* ── ENTRANCE ANIMATIONS ── */
+  .action-bar {
+    animation: slideDown 0.5s cubic-bezier(.22,.68,0,1.15) both,
+               barPulse 3s ease-in-out 1s infinite;
+  }
+  .page {
+    animation: fadeInUp 0.7s ease-out 0.15s both;
+  }
+
+  /* ── NAME SHIMMER ── */
+  .header h1 {
+    background: linear-gradient(110deg, #1a3560 30%, #5b90d6 50%, #1a3560 70%);
+    background-size: 300% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: nameShimmer 5s linear infinite;
+  }
+
+  /* ── SCROLL REVEAL ── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.55s ease, transform 0.55s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ── HOVER EFFECTS ── */
+  .project {
+    transition: transform 0.22s ease, border-left-color 0.22s ease,
+                box-shadow 0.22s ease;
+  }
+  .project:hover {
+    transform: translateX(5px);
+    border-left-color: #1a3560;
+    box-shadow: -3px 0 0 0 #1a3560;
+  }
+  .skills-grid .skill-label {
+    transition: color 0.2s;
+  }
+  .job-company {
+    transition: letter-spacing 0.3s ease;
+  }
+  .job:hover .job-company {
+    letter-spacing: 0.4px;
+  }
+  .action-bar button {
+    transition: background 0.18s, transform 0.18s;
+  }
+  .action-bar button:hover {
+    background: #e0eaff;
+    transform: scale(1.04);
   }
 </style>
 </head>
@@ -538,5 +618,36 @@
   </div>
 
 </div><!-- end page -->
+
+<script>
+  // Scroll-reveal using Intersection Observer
+  (function () {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+
+    // Stagger delay for sections
+    var delay = 0;
+    document.querySelectorAll('.section, .job').forEach(function (el) {
+      el.classList.add('reveal');
+      el.style.transitionDelay = delay + 'ms';
+      observer.observe(el);
+      delay = Math.min(delay + 60, 300);
+    });
+
+    // Projects reveal on scroll with no stagger
+    document.querySelectorAll('.project').forEach(function (el) {
+      el.classList.add('reveal');
+      el.style.transitionDelay = '0ms';
+      observer.observe(el);
+    });
+  })();
+</script>
+
 </body>
 </html>
