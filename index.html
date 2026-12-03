@@ -63,6 +63,7 @@
     text-rendering: optimizeLegibility;
   }
   a { color: inherit; text-decoration: none; }
+  .nw { white-space: nowrap; }
   ul, ol { list-style: none; }
   p, li { orphans: 2; widows: 2; }
   .ico {
@@ -147,20 +148,6 @@
   .headline .hp { white-space: nowrap; }
   .headline .sep { margin: 0 3px; font-weight: 400; color: rgba(94,234,212,.5); }
   .tagline { margin-top: 2px; font-size: 9.6pt; color: #cbd5e1; }
-  .now-badge {
-    flex: none; display: flex; flex-direction: column; gap: 1px;
-    padding: 10px 14px; border-radius: 12px;
-    background: rgba(255,255,255,.06);
-    border: 1px solid rgba(255,255,255,.14);
-    font-size: 8.4pt; color: #cbd5e1;
-  }
-  .now-badge strong { font-size: 10pt; color: #fff; font-weight: 700; }
-  .now-label {
-    display: inline-flex; align-items: center; gap: 6px;
-    font-size: 7.2pt; font-weight: 700; letter-spacing: 1.3px; text-transform: uppercase;
-    color: var(--teal-300);
-  }
-  .live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--teal-300); box-shadow: 0 0 0 3px rgba(94,234,212,.22); }
   .contact { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
   .contact li {
     display: inline-flex; align-items: center; gap: 7px;
@@ -176,7 +163,7 @@
   /* ══════════ CONTENT ══════════ */
   .content { padding: 22px 44px 38px; }
 
-  /* ── Career journey ── */
+  /* ── Career timeline ── */
   .glance {
     padding: 14px 16px;
     border: 1px solid var(--line); border-radius: 12px;
@@ -242,7 +229,6 @@
     color: #1e293b; background: var(--chip); border: 1px solid var(--line);
   }
   .chips-accent li { font-weight: 600; color: var(--teal-700); background: #fff; border-color: #a7e5dc; }
-  .chips-sm li { padding: 2px 7px; font-size: 7.7pt; color: var(--navy-700); background: #eef3f9; border-color: #dde6f1; }
 
   .competencies {
     display: flex; align-items: flex-start; gap: 12px;
@@ -331,11 +317,11 @@
   }
   .project-title { font-size: 10.4pt; font-weight: 700; line-height: 1.32; color: var(--ink); }
   .project-desc { margin: 3px 0 6px; font-size: 9.1pt; line-height: 1.48; color: var(--muted); }
-  .stack { display: flex; align-items: flex-start; gap: 8px; margin-top: 7px; }
+  .stack { margin-top: 7px; font-size: 8.6pt; line-height: 1.5; color: var(--muted); }
   .stack-label {
-    flex: none; padding-top: 2px;
+    display: inline-block; margin-right: 3px;
     font-size: 7.1pt; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase;
-    color: var(--muted);
+    color: var(--navy-700);
   }
   .extra {
     display: flex; align-items: flex-start; gap: 10px;
@@ -384,7 +370,7 @@
       background: linear-gradient(90deg, transparent, rgba(255,255,255,.6), transparent);
       animation: shine 2.8s ease-in-out infinite;
     }
-    .job.is-current .job-co::before, .live-dot { animation: pulse 2.4s ease-out infinite; }
+    .job.is-current .job-co::before { animation: pulse 2.4s ease-out infinite; }
     /* Name shimmer: a teal highlight sweeps from the first to the last letter, then pauses.
        Screen-only — print and reduced-motion keep the plain white name. */
     .name {
@@ -434,7 +420,7 @@
     margin: 10mm 10.5mm 12mm;
     @bottom-right {
       content: "Prashant R Waghmare  ·  Page " counter(page) " of " counter(pages);
-      font-family: 'Inter', Arial, sans-serif; font-size: 7pt; color: #94a3b8;
+      font-family: 'Inter', Arial, sans-serif; font-size: 7pt; color: #64748b;
     }
   }
   @media print {
@@ -464,9 +450,6 @@
     .name { font-size: 21pt; }
     .headline { margin-top: 4px; font-size: 9pt; }
     .tagline { font-size: 8.6pt; }
-    .now-badge { padding: 7px 11px; font-size: 7.8pt; }
-    .now-label { font-size: 7.4pt; }
-    .now-badge strong { font-size: 9pt; }
     .contact { margin-top: 10px; gap: 4px 16px; }
     .contact li { padding: 0; gap: 5px; font-size: 8pt; background: none; border: 0; border-radius: 0; }
     .contact .ico { width: 11px; height: 11px; }
@@ -488,7 +471,6 @@
     .competencies { margin-top: 8px; padding: 7px 10px; }
     .chips { gap: 4px; }
     .chips li { padding: 1.5px 6px; font-size: 7.8pt; }
-    .chips-sm li { padding: 1px 6px; font-size: 7.6pt; }
     .hl-grid { gap: 6px; }
     .hl-card { gap: 9px; padding: 7px 10px; }
     .hl-ico { width: 21px; height: 21px; border-radius: 6px; }
@@ -507,7 +489,7 @@
     .project-title { font-size: 9.7pt; }
     .project-desc { margin: 2px 0 4px; font-size: 8.6pt; line-height: 1.4; }
     .stack-label { font-size: 7.4pt; }
-    .stack { margin-top: 5px; }
+    .stack { margin-top: 5px; font-size: 8.2pt; line-height: 1.42; }
     .extra { padding: 7px 10px; font-size: 8.6pt; }
     .edu { padding: 8px 12px; }
     .section-title, .job-head, .project-kicker, .project-title, .project-desc, .project .bullets { break-after: avoid; page-break-after: avoid; }
@@ -542,6 +524,8 @@
   <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15v4M17 17h4M5 3v3M3.5 4.5h3"/></symbol>
   <symbol id="i-server" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="8" rx="2"/><rect x="2" y="13" width="20" height="8" rx="2"/><path d="M6 7h.01M6 17h.01"/></symbol>
   <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 22V4"/><path d="M4 4h13l-2.5 4.5L17 13H4"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
   <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
 </svg>
 
@@ -577,11 +561,6 @@
         <p class="headline"><span class="hp">Senior AI/ML Engineer</span> <span class="sep" aria-hidden="true">|</span> <span class="hp">GenAI &amp; LLM Platforms</span></p>
         <p class="tagline">Deep Learning · Computer Vision · NLP · MLOps</p>
       </div>
-      <div class="now-badge">
-        <span class="now-label"><span class="live-dot" aria-hidden="true"></span>Currently at</span>
-        <strong>BMW TechWorks India</strong>
-        <span>Enterprise GenAI &amp; deep learning</span>
-      </div>
     </div>
     <ul class="contact" aria-label="Contact details">
       <li><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:prashant100994@gmail.com">prashant100994@gmail.com</a></li>
@@ -593,16 +572,15 @@
 
   <div class="content">
 
-    <!-- ═══════════ CAREER JOURNEY ═══════════ -->
-    <section class="glance" aria-label="Career journey">
+    <!-- ═══════════ CAREER TIMELINE ═══════════ -->
+    <section class="glance" aria-label="Career timeline">
       <div class="journey">
         <div class="journey-head">
-          <span class="eyebrow">Career Journey</span>
+          <span class="eyebrow">Career Timeline</span>
           <ul class="facts" aria-label="Key facts">
             <li title="AI/ML &amp; software engineering, Jan 2019 – present"><strong>8 yrs</strong> experience</li>
             <li title="Delivered end-to-end across GenAI, deep learning, computer vision &amp; NLP"><strong>9+</strong> AI/ML projects</li>
-            <li title="Automotive · Manufacturing · Healthcare · Banking"><strong>4</strong> industries</li>
-            <li title="Distributed FP16 transformer training on AWS EC2"><strong>8-GPU</strong> training</li>
+            <li title="AWS, Kubernetes and Jetson edge devices"><strong>Cloud + Edge</strong> deployment</li>
           </ul>
         </div>
         <ol class="track">
@@ -618,7 +596,7 @@
             <span class="seg-bar"></span>
             <strong class="seg-co">Tata Technologies</strong>
             <span class="seg-role">Software Developer (Data Scientist)</span>
-            <span class="seg-cl">Tata Motors · Cummins · Tata Tinplate</span>
+            <span class="seg-cl">Clients: <span class="nw">Tata Motors</span> · <span class="nw">Cummins</span> · <span class="nw">Tata Tinplate</span></span>
           </li>
           <li class="seg seg-now" style="--m:25" data-start="2024-11">
             <span class="seg-top"><span>2024</span><span class="end">Present</span></span>
@@ -653,13 +631,15 @@
           <li>Multi-GPU Training</li>
           <li>MLOps</li>
           <li>Kubernetes &amp; IaC</li>
+          <li>Technical Leadership</li>
+          <li>Mentoring</li>
         </ul>
       </div>
     </section>
 
-    <!-- ═══════════ KEY HIGHLIGHTS ═══════════ -->
+    <!-- ═══════════ CAREER HIGHLIGHTS ═══════════ -->
     <section class="section" id="highlights" aria-labelledby="h-highlights">
-      <h2 class="section-title" id="h-highlights"><span class="st-ico"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg></span>Key Highlights</h2>
+      <h2 class="section-title" id="h-highlights"><span class="st-ico"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg></span>Career Highlights</h2>
       <ul class="hl-grid">
         <li class="hl-card">
           <span class="hl-ico"><svg class="ico" aria-hidden="true"><use href="#i-server"/></svg></span>
@@ -673,6 +653,20 @@
           <div>
             <h3 class="hl-title">Deep personalisation</h3>
             <p>Evolved an in-car recommender from a text classifier to a transformer where each driver's profile shapes every layer.</p>
+          </div>
+        </li>
+        <li class="hl-card">
+          <span class="hl-ico"><svg class="ico" aria-hidden="true"><use href="#i-flag"/></svg></span>
+          <div>
+            <h3 class="hl-title">Technical leadership</h3>
+            <p>Led projects and modules, made architecture and technology decisions, and conducted code reviews to uphold engineering standards.</p>
+          </div>
+        </li>
+        <li class="hl-card">
+          <span class="hl-ico"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></span>
+          <div>
+            <h3 class="hl-title">Mentoring &amp; collaboration</h3>
+            <p>Mentored and onboarded junior engineers, interviewed candidates, presented demos and knowledge sessions, and partnered with clients, stakeholders and international teams.</p>
           </div>
         </li>
         <li class="hl-card">
@@ -718,13 +712,10 @@
             <li>Integrated a centralised <strong>LLM proxy (LiteLLM)</strong> that issues per-user and per-team access keys and routes requests to BMW's internal LLM APIs.</li>
             <li><strong>Identified and closed a security gap</strong> that let users bypass platform controls by calling the LLM gateway directly, enforcing a network-level access restriction in the Istio service mesh.</li>
             <li>Engineered a <strong>Kubernetes agent-deployment system</strong> with Pulumi (IaC): on-demand pod provisioning, always-on agents, teardown and real-time status monitoring.</li>
-            <li>Created <strong>reference agents that speed up team onboarding</strong>, including a JIRA ticket summariser using LLM tool-calling, with Langfuse tracing and BMW's machine-to-machine authentication.</li>
+            <li>Created <strong>reference agents that accelerate team onboarding</strong>, including a Jira ticket summariser using LLM <span class="nw">tool-calling</span>, with Langfuse tracing and BMW's machine-to-machine authentication.</li>
             <li>Delivered <strong>multi-environment deployments</strong> (test, integration, production) with automated CI/CD pipelines and dependency management.</li>
           </ul>
-          <div class="stack">
-            <span class="stack-label">Tech</span>
-            <ul class="chips chips-sm"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Alembic</li><li>LiteLLM</li><li>OpenAI SDK</li><li>Langfuse</li><li>Kubernetes</li><li>Istio</li><li>Pulumi (IaC)</li><li>Docker</li><li>AWS ECR</li><li>JWT Auth</li></ul>
-          </div>
+          <p class="stack"><span class="stack-label">Tech</span> Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · LiteLLM · OpenAI SDK · Langfuse · Kubernetes · Istio · Pulumi (IaC) · Docker · AWS ECR · JWT Auth</p>
         </div>
 
         <div class="project">
@@ -741,10 +732,7 @@
             <li>Raised model reliability with <strong>strict data-quality filters</strong>, training only on drivers with sufficient, consistent interaction history across 3 months.</li>
             <li>Tracked experiments in <strong>MLflow</strong> with trained models stored on AWS S3, and evaluated Google's <strong>T5</strong> as an alternative sequence-modelling approach.</li>
           </ul>
-          <div class="stack">
-            <span class="stack-label">Tech</span>
-            <ul class="chips chips-sm"><li>Python</li><li>PyTorch</li><li>RoBERTa</li><li>ALBERT</li><li>GPT-2</li><li>T5x</li><li>BiGRU</li><li>K-Sparse Encoding</li><li>Hugging Face Transformers</li><li>PySpark</li><li>AWS Glue</li><li>S3</li><li>EC2 (multi-GPU)</li><li>MLflow</li><li>Focal Loss</li><li>FP16 Mixed Precision</li></ul>
-          </div>
+          <p class="stack"><span class="stack-label">Tech</span> Python · PyTorch · RoBERTa · ALBERT · GPT-2 · T5X · BiGRU · K-Sparse Encoding · Hugging Face Transformers · PySpark · AWS Glue · S3 · EC2 (multi-GPU) · MLflow · Focal Loss · FP16 Mixed Precision</p>
         </div>
 
         <div class="project">
@@ -758,10 +746,7 @@
             <li>Built a <strong>question-answering module</strong> that returns cited, context-aware answers from past episodes, e.g. “When did I last drive in heavy rain?” or “What music do I play on long trips?”</li>
             <li>Structured the system as <strong>two independently testable phases</strong> (memory formation → retrieval), making components easy to extend or replace.</li>
           </ul>
-          <div class="stack">
-            <span class="stack-label">Tech</span>
-            <ul class="chips chips-sm"><li>Python</li><li>ChromaDB</li><li>Milvus</li><li>LLM (structured extraction &amp; embeddings)</li><li>Vector Search</li><li>RAG (Retrieval-Augmented Generation)</li></ul>
-          </div>
+          <p class="stack"><span class="stack-label">Tech</span> Python · ChromaDB · Milvus · LLM (structured extraction &amp; embeddings) · Vector Search · RAG (Retrieval-Augmented Generation)</p>
         </div>
       </article>
 
@@ -784,30 +769,24 @@
           <p class="project-desc">Real-time computer vision system that detects and classifies dents, cracks and corrosion on running metal sheets for manufacturing quality control.</p>
           <ul class="bullets">
             <li>Trained and deployed a <strong>YOLO object-detection model on Jetson Nano</strong> for real-time, on-premise defect classification.</li>
-            <li>Curated and preprocessed diverse defect datasets, <strong>raising model accuracy and cutting false positives</strong>.</li>
-            <li>Shipped a <strong>Flask + Plotly dashboard</strong> for live defect monitoring and reporting.</li>
+            <li>Curated and preprocessed diverse defect datasets, <strong>improving model accuracy and reducing false positives</strong>.</li>
+            <li>Implemented a <strong>Flask + Plotly dashboard</strong> for live defect monitoring and reporting.</li>
             <li>Led production incident response, keeping <strong>data processing error-free</strong>.</li>
           </ul>
-          <div class="stack">
-            <span class="stack-label">Tech</span>
-            <ul class="chips chips-sm"><li>Python</li><li>Flask</li><li>YOLO</li><li>S3</li><li>PostgreSQL</li><li>Plotly</li><li>Jetson Nano</li></ul>
-          </div>
+          <p class="stack"><span class="stack-label">Tech</span> Python · Flask · YOLO · S3 · PostgreSQL · Plotly · Jetson Nano</p>
         </div>
 
         <div class="project">
           <div class="project-kicker">Computer Vision · Edge AI <span class="client-pill">Client: Cummins</span></div>
           <h4 class="project-title">Gasket Detection System</h4>
-          <p class="project-desc">Computer vision system for precise gasket detection and orientation identification across varied manufacturing contexts.</p>
+          <p class="project-desc">Computer vision system for precise gasket detection and orientation identification in manufacturing.</p>
           <ul class="bullets">
-            <li>Took a <strong>YOLO gasket-detection pipeline on Jetson Xavier</strong> from data to deployment.</li>
-            <li>Boosted <strong>model precision</strong> across varied assembly contexts through advanced data preprocessing.</li>
+            <li>Delivered an end-to-end <strong>YOLO gasket-detection pipeline on Jetson Xavier</strong>, from data preparation to deployment.</li>
+            <li>Improved <strong>model precision</strong> across varied assembly contexts through advanced data preprocessing.</li>
             <li>Integrated <strong>Oracle DB</strong> to store and query detection insights.</li>
             <li>Owned live performance monitoring, <strong>resolving anomalies proactively</strong>.</li>
           </ul>
-          <div class="stack">
-            <span class="stack-label">Tech</span>
-            <ul class="chips chips-sm"><li>Python</li><li>YOLO</li><li>Oracle DB</li><li>Plotly</li><li>Jetson Xavier</li></ul>
-          </div>
+          <p class="stack"><span class="stack-label">Tech</span> Python · YOLO · Oracle DB · Plotly · Jetson Xavier</p>
         </div>
 
         <div class="project">
@@ -815,15 +794,12 @@
           <h4 class="project-title">Sensor Fault Detection System</h4>
           <p class="project-desc">ML system that identifies and promptly reports anomalies in sensor data streams, improving operational reliability.</p>
           <ul class="bullets">
-            <li>Put <strong>ensemble ML models (Random Forest, XGBoost, DBSCAN)</strong> into production on AWS EC2 for sensor-fault detection.</li>
-            <li>Wrote pipelines that clean and prepare <strong>sensor time-series data</strong> for modelling.</li>
+            <li>Deployed <strong>ensemble ML models (Random Forest, XGBoost, DBSCAN)</strong> to production on AWS EC2 for sensor-fault detection.</li>
+            <li>Developed pipelines that clean and prepare <strong>sensor time-series data</strong> for modelling.</li>
             <li>Built dashboards and ad-hoc reports for <strong>real-time anomaly monitoring</strong> and stakeholder review.</li>
             <li>Sustained <strong>error-free daily data processing</strong> through proactive incident management.</li>
           </ul>
-          <div class="stack">
-            <span class="stack-label">Tech</span>
-            <ul class="chips chips-sm"><li>Python</li><li>Flask</li><li>PostgreSQL</li><li>Random Forest</li><li>XGBoost</li><li>DBSCAN</li><li>Plotly</li><li>AWS EC2</li></ul>
-          </div>
+          <p class="stack"><span class="stack-label">Tech</span> Python · Flask · PostgreSQL · Random Forest · XGBoost · DBSCAN · Plotly · AWS EC2</p>
         </div>
       </article>
 
@@ -843,31 +819,25 @@
         <div class="project">
           <div class="project-kicker">NLP · Text Classification</div>
           <h4 class="project-title">Electronic Health Records Stratification (ML + NLP)</h4>
-          <p class="project-desc">ML + NLP pipeline that stratifies electronic health records (EHR) into medical sub-domains for clinical decision support.</p>
+          <p class="project-desc">NLP pipeline that stratifies electronic health records (EHR) into medical sub-domains for clinical decision support.</p>
           <ul class="bullets">
             <li>Created a <strong>multi-class text classifier (NLTK)</strong> that sorts medical notes into sub-domains, enabling faster clinical triage.</li>
             <li>Engineered features from <strong>EHR text corpora</strong> through preprocessing and tokenisation.</li>
             <li>Benchmarked Logistic Regression, KNN, Decision Tree and Random Forest classifiers to <strong>select the most accurate model</strong> for production.</li>
           </ul>
-          <div class="stack">
-            <span class="stack-label">Tech</span>
-            <ul class="chips chips-sm"><li>Python</li><li>NLTK</li><li>Scikit-learn</li><li>Logistic Regression</li><li>KNN</li><li>Decision Tree</li><li>Random Forest</li><li>Pandas</li></ul>
-          </div>
+          <p class="stack"><span class="stack-label">Tech</span> Python · NLTK · Scikit-learn · Logistic Regression · KNN · Decision Tree · Random Forest · Pandas</p>
         </div>
 
         <div class="project">
           <div class="project-kicker">Machine Learning · Regression</div>
           <h4 class="project-title">Interest Rate Prediction for Banking Collateral</h4>
-          <p class="project-desc">Automated the banking process of setting interest rates for client collateral, using regression and ensemble learning served through a Flask API.</p>
+          <p class="project-desc">ML service that automates how a bank sets interest rates for client collateral, using regression and ensemble learning served through a Flask API.</p>
           <ul class="bullets">
             <li>Designed a <strong>regression pipeline</strong> (linear, tree-based and ensemble models) that predicts interest rates from collateral features.</li>
-            <li>Shipped the model as a <strong>Flask microservice</strong>, automating banking decision workflows.</li>
+            <li>Deployed the model as a <strong>Flask microservice</strong>, automating banking decision workflows.</li>
             <li>Owned data preparation, model evaluation and production handoff end to end.</li>
           </ul>
-          <div class="stack">
-            <span class="stack-label">Tech</span>
-            <ul class="chips chips-sm"><li>Python</li><li>Flask</li><li>Linear Regression</li><li>Random Forest</li><li>XGBoost</li><li>Scikit-learn</li><li>SQL</li><li>AWS</li></ul>
-          </div>
+          <p class="stack"><span class="stack-label">Tech</span> Python · Flask · Linear Regression · Random Forest · XGBoost · Scikit-learn · SQL · AWS</p>
         </div>
 
         <div class="project">
@@ -876,18 +846,15 @@
           <p class="project-desc">Analytical ML study of how pharmaceutical drugs affect multiple immunity types, using mathematical modelling and classification.</p>
           <ul class="bullets">
             <li>Classified <strong>immune-response patterns</strong> in drug-immunity datasets with Logistic Regression, KNN, Decision Tree and Random Forest.</li>
-            <li>Ran exploratory data analysis and statistical modelling that <strong>surfaced actionable insights</strong>.</li>
-            <li>Covered the complete ML lifecycle: data preparation, model training, evaluation and reporting.</li>
+            <li>Conducted exploratory data analysis and statistical modelling that <strong>surfaced actionable insights</strong>.</li>
+            <li>Managed the complete ML lifecycle: data preparation, model training, evaluation and reporting.</li>
           </ul>
-          <div class="stack">
-            <span class="stack-label">Tech</span>
-            <ul class="chips chips-sm"><li>Python</li><li>Scikit-learn</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Seaborn</li></ul>
-          </div>
+          <p class="stack"><span class="stack-label">Tech</span> Python · Scikit-learn · Pandas · NumPy · Matplotlib · Seaborn</p>
         </div>
 
         <div class="extra">
           <span class="hl-ico"><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></span>
-          <p><strong>Additional contributions:</strong> NLP pipelines for auto-document recommendation (RASA, spaCy, NLTK), speech-to-text, sentiment analysis and text classification; computer vision POCs for object and face-mask detection (TensorFlow, OpenCV); Plotly / Matplotlib dashboards; on-premise RDBMS data migrations.</p>
+          <p><strong>Additional contributions:</strong> NLP pipelines for auto-document recommendation (Rasa, spaCy, NLTK), speech-to-text, sentiment analysis and text classification; computer vision POCs for object and face-mask detection (TensorFlow, OpenCV); Plotly / Matplotlib dashboards; on-premise RDBMS data migrations.</p>
         </div>
       </article>
     </section>
@@ -906,7 +873,7 @@
         </div>
         <div class="skill-row">
           <dt>Deep Learning</dt>
-          <dd><ul class="chips"><li>PyTorch</li><li>TensorFlow</li><li>Keras</li><li>Hugging Face Transformers</li><li>RoBERTa</li><li>ALBERT</li><li>GPT-2</li><li>T5x</li><li>BiGRU</li><li>K-Sparse Encoding</li><li>Focal Loss</li><li>FP16 Mixed Precision</li><li>Multi-GPU Training</li></ul></dd>
+          <dd><ul class="chips"><li>PyTorch</li><li>TensorFlow</li><li>Keras</li><li>Hugging Face Transformers</li><li>RoBERTa</li><li>ALBERT</li><li>GPT-2</li><li>T5X</li><li>BiGRU</li><li>K-Sparse Encoding</li><li>Focal Loss</li><li>FP16 Mixed Precision</li><li>Multi-GPU Training</li></ul></dd>
         </div>
         <div class="skill-row">
           <dt>Machine Learning</dt>
@@ -918,7 +885,7 @@
         </div>
         <div class="skill-row">
           <dt>NLP</dt>
-          <dd><ul class="chips"><li>RASA</li><li>spaCy</li><li>NLTK</li><li>Author2Vec</li></ul></dd>
+          <dd><ul class="chips"><li>Rasa</li><li>spaCy</li><li>NLTK</li><li>Author2Vec</li></ul></dd>
         </div>
         <div class="skill-row">
           <dt>Frameworks</dt>
